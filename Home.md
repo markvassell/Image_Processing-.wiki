@@ -4,7 +4,7 @@ See the listed wiki pages for respective documentation.
 
 /--------/
 /
-/ **Coloring**
+ **Coloring**
  **Book**
  **Project**
 / **Digital Image Processing**
