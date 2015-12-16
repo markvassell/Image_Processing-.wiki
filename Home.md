@@ -5,8 +5,8 @@ See the listed wiki pages for respective documentation.
 /--------/
 /
 / **Coloring**
-/ **Book**
-/ **Project**
+ **Book**
+ **Project**
 / **Digital Image Processing**
 /
 /--------/
