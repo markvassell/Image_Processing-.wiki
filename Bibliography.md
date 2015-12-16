@@ -8,4 +8,3 @@ Here are the sources we used in educating ourselves and in creation of our proje
 
 [4] Paris, S, MIT, Bilateral Filter Explanation, 2005 http://people.csail.mit.edu/sparis/bf_course/course_notes.pdf 
 
-[5] Our GitHub Repository https://github.com/markvassell/Image_Processing- 
