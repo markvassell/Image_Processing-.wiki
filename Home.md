@@ -4,9 +4,9 @@ See the listed wiki pages for respective documentation.
 
 =======================================
 =
-=**Coloring**
-=**Book**
-=**Project**
-=**Digital Image Processing**
+= **Coloring**
+= **Book**
+= **Project**
+= **Digital Image Processing**
 =
 =======================================
