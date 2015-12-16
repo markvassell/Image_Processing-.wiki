@@ -3,8 +3,11 @@ After posting our final project on GitHub and completing the wiki for it, our in
 Plans for a future build that may be valuable commercially:
 
 •	Parallelization/optimization
+
 •	Dynamic/predicted sigma
+
 •	Implement as web/mobile application
+
 •	Partnership with publisher to print coloring books
 
 However, our project in its current state is optimal for submission as a personal/learning tool, and we were able to learn a ton about bilateral filtering during the process of making it ; all in all, it was a success.
