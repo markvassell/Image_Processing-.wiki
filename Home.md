@@ -1,12 +1,7 @@
-# /--------/
-# /
 #  **Coloring**
 #  **Book**
 #  **Project**
-# / **Digital Image Processing**
-# /
-# /--------/
-
+## Digital Image Processing
 
 Welcome to the Image_Processing- wiki!
 
